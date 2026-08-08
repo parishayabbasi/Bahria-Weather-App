@@ -1,0 +1,6 @@
+{
+  "name": "Bahria Weather",
+  "description": "A minimalistic weather web app for Bahria Town, Karachi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
